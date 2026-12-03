@@ -1,0 +1,19 @@
+# developer-resume-parse-index
+
+> Parse developer resumes into fields and index them for search with a Python service.
+
+## What this repository proves
+
+User outcome: A typed parse-and-index workflow with a focused test and migration checklist.
+Use case: developer resume parsing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiClient(key)`
+
+Infrai capabilities used: pdf.parse, vector.upsert
+Runnable entry points: see README.md
+Verification sources: `tests/__init__.py`, `tests/test_resume_parse_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
